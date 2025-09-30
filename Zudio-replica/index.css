@@ -1,0 +1,379 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --c-black: #0a0a0a;
+    --c-white: #ffffff;
+    --c-gray-dark: #333;
+    --c-gray-light: #f9f9f9;
+    --c-gray-border: #e0e0e0;
+    --font-serif: 'Times New Roman', Times, serif;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    background: url(logo.jpg) no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: var(--font-sans);
+    color: var(--c-gray-dark);
+    line-height: 1.6;
+}
+header{
+    background-color: var(--c-white);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+header>.secondary-nav{
+    background-color: var(--c-black);
+    padding: 0.5rem 1rem;
+}
+header>.secondary-nav p{
+    color: var(--c-white);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    font-weight: 300;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+header>.primary-nav>.nav-logo{
+    font-family: 'Times New Roman', Times, serif;
+    padding-left: 2%;
+}
+.basic-flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.primary-nav {
+    padding: 1rem 2%;
+}
+
+header>.primary-nav>.nav-items{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.nav-items>a{
+    text-decoration: none;
+    color: var(--c-gray-dark);
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 5px 0;
+    position: relative;
+    transition: color 0.3s ease;
+}
+.nav-items>a:hover{
+    color: var(--c-black);
+}
+
+.nav-items>a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--c-black);
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform 0.3s ease-out;
+}
+.nav-items>a:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+.home-section {
+    height: 70vh;
+}
+
+.about-section {
+    padding: 60px 40px;
+    margin: 60px auto;
+    max-width: 1100px;
+    background-color: rgba(255, 255, 255, 0.97);
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.about-section h2,
+.contact-section h2,
+.shop-section h2,
+.franchise-section h2,
+.privacy-section h2,
+.refund-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-family: var(--font-serif);
+    font-weight: 400;
+    color: var(--c-black);
+}
+
+.about-section p,
+.privacy-section p,
+.refund-section p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* --- Contact Section --- */
+.contact-section {
+    padding: 60px 40px;
+    margin: 60px auto;
+    max-width: 1100px;
+    background-color: rgba(255, 255, 255, 0.97);
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.contact-section p {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-form .form-group {
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--c-gray-border);
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: var(--font-sans);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--c-black);
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.1);
+}
+
+.submit-btn,
+.add-to-cart-btn,
+.cta-btn {
+    display: inline-block;
+    width: 100%;
+    padding: 15px;
+    background-color: var(--c-black);
+    color: var(--c-white);
+    border: 2px solid var(--c-black);
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.submit-btn:hover,
+.add-to-cart-btn:hover,
+.cta-btn:hover {
+    background-color: var(--c-white);
+    color: var(--c-black);
+}
+
+/* --- Shop Online Section --- */
+.shop-section {
+    padding: 60px 40px;
+    margin: 60px auto;
+    max-width: 1200px;
+    background-color: rgba(255, 255, 255, 0.97);
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.shop-section h2 {
+    margin-bottom: 40px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background-color: var(--c-white);
+    border: 1px solid var(--c-gray-border);
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    height: 200px;
+}
+
+.product-card h3 {
+    font-size: 1.2rem;
+    margin: 20px 10px 10px;
+    font-weight: 600;
+}
+
+.product-card .price {
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--c-gray-dark);
+    margin-bottom: 20px;
+}
+
+.product-card .add-to-cart-btn {
+    width: calc(100% - 40px);
+}
+
+/* --- Franchise Us Section --- */
+.franchise-section {
+    padding: 60px 40px;
+    margin: 60px auto;
+    max-width: 1100px;
+    background-color: rgba(255, 255, 255, 0.97);
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.franchise-section p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.franchise-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+.privacy-section h3,
+.refund-section h3,
+.franchise-info h3 {
+    font-size: 1.5rem;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    text-align: left;
+    color: var(--c-black);
+}
+
+.franchise-info ul {
+    list-style-type: '✓ ';
+    padding-left: 20px;
+    margin-bottom: 30px;
+    text-align: left;
+    display: inline-block;
+}
+
+.franchise-info li {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+/* --- Privacy Policy Section --- */
+.privacy-section {
+    padding: 60px 40px;
+    margin: 60px auto;
+    max-width: 1100px;
+    background-color: rgba(255, 255, 255, 0.97);
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Refund Policy Section --- */
+.refund-section {
+    padding: 60px 40px;
+    margin: 60px auto;
+    max-width: 1100px;
+    background-color: rgba(255, 255, 255, 0.97);
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Responsive Design for Mobile using Flexbox --- */
+@media (max-width: 768px) {
+    /* Adjust top banner text and padding */
+    header>.secondary-nav p {
+        font-size: 0.9rem;
+        padding: 0;
+    }
+    /* Allow header to resize based on content */
+    header {
+        height: auto;
+        padding-bottom: 20px; /* Add space at the bottom of the header */
+    }
+
+    /* Stack logo and nav items vertically */
+    .primary-nav {
+        flex-direction: column;
+        gap: 20px; /* Add gap between logo and nav items */
+        padding: 1rem;
+    }
+
+    /* Make nav items container wrap items and center them */
+    header>.primary-nav>.nav-items {
+        width: 100%;
+        flex-wrap: wrap; /* Allow items to wrap to the next line */
+        justify-content: center; /* Center the wrapped items */
+        gap: 15px 25px;
+    }
+
+    /* Adjust home and about sections for mobile */
+    .home-section {
+        height: 50vh;
+    }
+
+    .about-section,
+    .contact-section,
+    .shop-section,
+    .franchise-section,
+    .privacy-section,
+    .refund-section {
+        padding: 40px 20px;
+        margin: 40px 15px;
+    }
+
+    .about-section p,
+    .privacy-section p,
+    .refund-section p {
+        font-size: 1rem;
+        text-align: left; /* Left-align is often more readable on narrow screens */
+    }
+}
